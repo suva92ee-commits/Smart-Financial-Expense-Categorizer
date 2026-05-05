@@ -312,7 +312,7 @@ Entertainment       1.00    1.00      1.00        5
 
 ## Author
 
-Built as a portfolio project demonstrating practical ML for personal finance automation.
+Author Name- Suvadeep Mallik.
 ```
 ⭐ If you find this useful, give it a star on GitHub!
 ```
